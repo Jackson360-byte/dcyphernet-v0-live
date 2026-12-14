@@ -3,6 +3,7 @@ import { HeroSection } from "@/components/hero-section"
 import { StorySection } from "@/components/story-section"
 import { ServicesSection } from "@/components/services-section"
 import { AIAutomationSection } from "@/components/ai-automation-section"
+import { ClinicSection } from "@/components/clinic-section"
 import { ProjectsSection } from "@/components/projects-section"
 import { AboutSection } from "@/components/about-section"
 import { CTASection } from "@/components/cta-section"
@@ -16,6 +17,7 @@ export default function Home() {
       <StorySection />
       <ServicesSection />
       <AIAutomationSection />
+      <ClinicSection />
       <ProjectsSection />
       <AboutSection />
       <CTASection />
